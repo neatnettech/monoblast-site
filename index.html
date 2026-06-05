@@ -3,105 +3,131 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Monoblast — Privacy Policy</title>
+<title>Monoblast — Neon Block Puzzle</title>
+<meta name="description" content="Monoblast is a minimal neon block puzzle for iPhone. Drop pieces on an 8×8 board, clear rows and columns, chase combos, and keep a daily streak." />
+<!-- Open Graph: makes shared links show a title/description card. -->
+<meta property="og:title" content="Monoblast — Neon Block Puzzle" />
+<meta property="og:description" content="Monochrome arcade, neon payoff. Drop, clear, combo. A daily challenge with streaks." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://neatnettech.github.io/monoblast-site/" />
 <style>
   :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
   body {
     margin: 0; background: #000; color: #fff;
     font: 16px/1.6 -apple-system, "SF Pro Text", system-ui, sans-serif;
-    padding: 48px 20px 80px;
+    padding: 0 20px 80px;
+    -webkit-font-smoothing: antialiased;
   }
-  main { max-width: 720px; margin: 0 auto; }
-  h1 { font-size: 28px; letter-spacing: 1px; }
-  h2 { font-size: 18px; margin-top: 36px; color: #fff; }
-  p, li { color: #cfcfcf; }
+  main { max-width: 760px; margin: 0 auto; }
+
+  /* ── Hero ─────────────────────────────────────────────────── */
+  .hero { text-align: center; padding: 88px 0 56px; }
+  /* Neon block row echoes the in-app splash: the lone splash of color. */
+  .blocks { display: flex; gap: 8px; justify-content: center; margin-bottom: 28px; }
+  .blocks span {
+    width: 22px; height: 22px; border-radius: 4px; display: inline-block;
+    box-shadow: 0 0 14px currentColor; color: inherit;
+  }
+  h1 {
+    font-size: clamp(40px, 12vw, 72px); letter-spacing: 3px; margin: 0;
+    font-weight: 800;
+  }
+  .tagline { color: #cfcfcf; font-size: clamp(16px, 4vw, 20px); margin: 14px 0 0; }
+
+  /* ── App Store badge / CTA ────────────────────────────────── */
+  .cta { margin: 36px 0 8px; }
+  .badge {
+    display: inline-block; padding: 14px 26px; border-radius: 12px;
+    border: 1px solid #333; color: #888; font-size: 15px; letter-spacing: 0.5px;
+  }
+  /* TODO: when the app is live, replace .badge with the official
+     App Store badge image linking to the product page:
+     <a href="https://apps.apple.com/app/idXXXXXXXXX">
+       <img src="appstore-badge.svg" alt="Download on the App Store" height="52" />
+     </a> */
+
+  /* ── Feature grid ─────────────────────────────────────────── */
+  .features {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px; margin: 56px 0;
+  }
+  .card {
+    border: 1px solid #1c1c1c; border-radius: 14px; padding: 22px;
+    background: #0a0a0a;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 17px; }
+  .card p { margin: 0; color: #cfcfcf; font-size: 15px; }
+  .card .dot { font-size: 13px; letter-spacing: 2px; }
+
   a { color: #00E5FF; }
-  .muted { color: #888; font-size: 14px; }
-  code { color: #FFD60A; }
-  hr { border: none; border-top: 1px solid #333; margin: 40px 0; }
+  hr { border: none; border-top: 1px solid #222; margin: 56px 0 28px; }
+  .foot { text-align: center; color: #888; font-size: 14px; }
+  .foot a { color: #888; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Monoblast — Privacy Policy</h1>
-  <p class="muted">Last updated: 3 June 2026</p>
+  <section class="hero">
+    <!-- Same 7 neon colors as the in-app "neon" skin. -->
+    <div class="blocks" aria-hidden="true">
+      <span style="background:#FF3B30;color:#FF3B30"></span>
+      <span style="background:#FF9500;color:#FF9500"></span>
+      <span style="background:#FFD60A;color:#FFD60A"></span>
+      <span style="background:#34C759;color:#34C759"></span>
+      <span style="background:#00E5FF;color:#00E5FF"></span>
+      <span style="background:#7D5FFF;color:#7D5FFF"></span>
+      <span style="background:#FF2D92;color:#FF2D92"></span>
+    </div>
+    <!-- TODO: name — placeholder wordmark until the final name is set. -->
+    <h1>MONOBLAST</h1>
+    <p class="tagline">Monochrome arcade, neon payoff. Drop, clear, combo.</p>
 
-  <p>
-    Monoblast (“the app”, “we”, “us”) is a single-player block-puzzle game. This
-    policy explains what data the app handles and the third-party services it uses.
-    We keep it short because the app collects very little.
-  </p>
+    <div class="cta">
+      <span class="badge">Coming soon to the App Store</span>
+    </div>
+  </section>
 
-  <h2>1. No account, minimal data</h2>
-  <p>
-    The app has no login or user accounts. Your game progress — high scores, coins,
-    owned cosmetic skins, daily-challenge streak, and settings — is stored
-    <strong>only on your device</strong> (in iOS <code>UserDefaults</code>). We do
-    not collect, transmit, or sell this data.
-  </p>
-
-  <h2>2. Advertising (Google AdMob)</h2>
-  <p>
-    The free version of the app shows ads via Google AdMob. To serve ads, Google’s
-    SDK may collect device information and identifiers (such as the Advertising
-    Identifier, IDFA). With your permission it may use these for personalized ads;
-    without permission, ads are non-personalized.
-  </p>
-  <p>
-    See Google’s policies:
-    <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and
-    <a href="https://support.google.com/admob/answer/6128543">How Google uses data</a>.
-  </p>
-
-  <h2>3. App Tracking Transparency</h2>
-  <p>
-    On first launch the app asks for permission to track via Apple’s App Tracking
-    Transparency prompt. If you decline, the app serves non-personalized ads and
-    does not use the IDFA for tracking. You can change this any time in iOS
-    Settings → Privacy &amp; Security → Tracking.
-  </p>
-
-  <h2>4. Purchases (Apple StoreKit)</h2>
-  <p>
-    The optional “Remove Ads” purchase is processed entirely by Apple. We never
-    receive your name, card, or payment details — only whether the purchase is
-    active, so we can hide ads.
-  </p>
-
-  <h2>5. Game Center (Apple)</h2>
-  <p>
-    If you sign in to Game Center, the app submits your scores to Apple’s
-    leaderboards. Game Center is operated by Apple under
-    <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.
-    Leaderboards are optional — declining Game Center simply hides them.
-  </p>
-
-  <h2>6. Children</h2>
-  <p>
-    The app is not directed to children under 13 and does not knowingly collect
-    personal information from them.
-  </p>
-
-  <h2>7. Your choices</h2>
-  <ul>
-    <li>Decline tracking in the ATT prompt or iOS Tracking settings.</li>
-    <li>Buy “Remove Ads” to stop banner and interstitial ads.</li>
-    <li>Delete the app to remove all locally stored data.</li>
-  </ul>
-
-  <h2>8. Changes</h2>
-  <p>
-    We may update this policy as the app evolves. Material changes will be posted
-    on this page with a new “Last updated” date.
-  </p>
-
-  <h2>9. Contact</h2>
-  <p>
-    Questions? Email <a href="mailto:pp@neatnet.tech">pp@neatnet.tech</a>.
-  </p>
+  <section class="features">
+    <div class="card">
+      <p class="dot" style="color:#00E5FF">▦</p>
+      <h3>Pure block puzzle</h3>
+      <p>Drop pieces on an 8×8 board. Fill any row or column and it clears instantly.</p>
+    </div>
+    <div class="card">
+      <p class="dot" style="color:#FFD60A">✦</p>
+      <h3>Combos that pop</h3>
+      <p>Clear lines on back-to-back moves to build a combo and multiply your score.</p>
+    </div>
+    <div class="card">
+      <p class="dot" style="color:#34C759">◷</p>
+      <h3>Daily challenge + streaks</h3>
+      <p>The same board for everyone each day. Play every day to grow your streak.</p>
+    </div>
+    <div class="card">
+      <p class="dot" style="color:#FF2D92">◆</p>
+      <h3>Neon skins</h3>
+      <p>Earn coins by playing and spend them on cosmetic skins. Gameplay never changes.</p>
+    </div>
+    <div class="card">
+      <p class="dot" style="color:#7D5FFF">✸</p>
+      <h3>Built for everyone</h3>
+      <p>Color-blind patterns, VoiceOver labels, and Reduced Motion support, on any skin.</p>
+    </div>
+    <div class="card">
+      <p class="dot" style="color:#FF9500">◎</p>
+      <h3>Yours, on device</h3>
+      <p>No account. Progress stays on your iPhone. Game Center leaderboards are optional.</p>
+    </div>
+  </section>
 
   <hr />
-  <p class="muted">© 2026 NeatNet. Monoblast is a working title.</p>
+  <p class="foot">
+    <a href="support.html">Support</a> ·
+    <a href="privacy.html">Privacy</a> ·
+    <a href="mailto:pp@neatnet.tech">pp@neatnet.tech</a><br />
+    © 2026 NeatNet. Monoblast is a working title.
+  </p>
 </main>
 </body>
 </html>
